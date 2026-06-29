@@ -1,0 +1,16 @@
+[
+{
+  "modid": "tcm",
+  "name": "Turtle's Crazy Mod",
+  "description": "The Craziest Mod You'll Ever See.",
+  "version": "${version}",
+  "mcversion": "${minecraft_version}",
+  "url": "",
+  "updateUrl": "",
+  "authorList": ["TheAmazingTurtle"],
+  "credits": "TheAmazingTurtle",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": []
+}
+]
